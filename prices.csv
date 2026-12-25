@@ -1,0 +1,12 @@
+
+material,unit,price_egp,source,last_updated,specification,price_basis,original_price,exchange_rate,source_url,price_notes
+Ready_mix_concrete,m3,3549,Ministry_of_Housing,October_2026,Ready_mix_concrete,Official_Egypt,3549 EGP/m3,,,
+Reinforcing_steel,ton,43500,Ministry_of_Housing,November_2026,Ordinary_reinforcing_steel,Official_Egypt,43500 EGP/ton,,,
+Cement,ton,,,Pending_official_price,,,
+Sand,m3,,,Pending_official_price,,,
+Aggregates,m3,,,Pending_official_price,,,
+PT_strands_12.7mm,ton,28882.67,Shandong_Baotai,December_2026,12.7mm_1860MPa,International_FOB_estimate,535 USD/ton,53.9863,https://sdbtgroup.en.made-in-china.com/product-group/rosfxnUOIgpT/Others-Carbon-Steel-1.html,Midpoint of 510-560 USD/ton; excludes import costs
+PT_strands_15.2mm,ton,28882.67,Shandong_Baotai,December_2026,15.2mm_1860MPa,International_FOB_estimate,535 USD/ton,53.9863,https://sdbtgroup.en.made-in-china.com/product-group/rosfxnUOIgpT/Others-Carbon-Steel-1.html,Midpoint of 510-560 USD/ton; excludes import costs
+PT_anchorages,unit,,,Pending_supplier_quotation,,,
+PT_ducts,m,,,Pending_supplier_quotation,,,
+
